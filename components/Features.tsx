@@ -57,7 +57,7 @@ const features = [
               <h3 className="text-white text-[13px] font-medium mb-1">{title}</h3>
               <p className="text-white/40 text-[12px] leading-relaxed">{desc}</p>
             </div>
-          ))}
+          ))}a
         </div>
       </section>
     )
